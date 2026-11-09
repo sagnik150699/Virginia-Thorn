@@ -50,7 +50,7 @@ if (Number(process.versions.node.split('.')[0]) < 20) {
 
 const ROOT = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
-const SITE_URL = 'https://virginiathorn.com/';
+const SITE_URL = 'https://virginia-thorn.web.app/';
 
 // Pages that are hidden from search engines and must never appear in sitemap.xml
 const NOT_IN_SITEMAP = new Set(['404.html', 'cv.html']);
@@ -259,7 +259,7 @@ function resolveLocal(raw, fromFolder) {
 }
 
 // Absolute addresses on the site's own domain, such as share images and canonical links
-const SITE_URL_PATTERN = /https?:\/\/(?:www\.)?virginiathorn\.com(?![\w-]|\.[\w-])([^\s"'<>()[\]{}\\,]*)/gi;
+const SITE_URL_PATTERN = /https?:\/\/virginia-thorn\.web\.app(?![\w-]|\.[\w-])([^\s"'<>()[\]{}\\,]*)/gi;
 function siteUrlsIn(text) {
   const found = [];
   for (const m of text.matchAll(SITE_URL_PATTERN)) {
@@ -583,7 +583,7 @@ async function checkPages(r) {
   let siteRefs = 0;
   const standalone = []; // pages without the site navigation
 
-  // Absolute addresses on virginiathorn.com must exist in public/ too (share images, canonical links)
+  // Absolute addresses on virginia-thorn.web.app must exist in public/ too (share images, canonical links)
   const checkSiteUrls = (text, label, lineOf) => {
     for (const { url, urlPath, index } of siteUrlsIn(text)) {
       siteRefs++;
@@ -683,7 +683,7 @@ async function checkPages(r) {
     checkSiteUrls(text, `public/${rel}`, lineFinder(text));
   }
 
-  r.note(`${pages.length} pages: ${localRefs} links and files on this site, ${siteRefs} full virginiathorn.com addresses.`);
+  r.note(`${pages.length} pages: ${localRefs} links and files on this site, ${siteRefs} full virginia-thorn.web.app addresses.`);
   r.fix =
     'Correct each address so it matches a real file in public/ (upper/lower case matters on the live site), or add the missing file. ' +
     'A page missing its basics can copy them from a working page at the same folder depth. ' +

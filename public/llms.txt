@@ -22,7 +22,7 @@ Virginia Thorn is a graduate of Rose Bruford College. She received an Emmy Award
 
 ## Links
 
-- Website: https://virginiathorn.com
+- Website: https://virginia-thorn.web.app
 - Spotlight: https://www.spotlight.com/2378-4534-1999
 - IMDb: https://www.imdb.com/name/nm2342284/
 - YouTube: https://www.youtube.com/channel/UCLiNj67wFo1XaHqo8nef8YA
@@ -34,15 +34,15 @@ Virginia Thorn is a graduate of Rose Bruford College. She received an Emmy Award
 
 ## Site Pages
 
-- [Home](https://virginiathorn.com/): Overview, featured projects, headshots, and contact.
-- [Biography](https://virginiathorn.com/bio.html): Full biography and career history.
-- [Reels](https://virginiathorn.com/reels.html): Acting showreel, singing showreel, commercial voice-over reel, music videos.
-- [Headshots](https://virginiathorn.com/headshots.html): Professional headshots and portraits.
-- [Music](https://virginiathorn.com/music.html): Music biography, albums, singing showreel, and live performance videos.
-- [Voice Over](https://virginiathorn.com/voiceover.html): Voice-over showreels, portfolio samples, studio specifications, and biography.
-- [Projects](https://virginiathorn.com/projects.html): Theatre and performance project archive.
-- [Contact](https://virginiathorn.com/contact.html): Booking enquiries and contact form.
-- [Best voice-over artist in the UK?](https://virginiathorn.com/best-voice-over-artist-uk.html): Why clients book Virginia Thorn as a British female voice-over artist in London and the UK, with voice samples, an FAQ, and why a human voice-over artist often beats an AI voice.
+- [Home](https://virginia-thorn.web.app/): Overview, featured projects, headshots, and contact.
+- [Biography](https://virginia-thorn.web.app/bio.html): Full biography and career history.
+- [Reels](https://virginia-thorn.web.app/reels.html): Acting showreel, singing showreel, commercial voice-over reel, music videos.
+- [Headshots](https://virginia-thorn.web.app/headshots.html): Professional headshots and portraits.
+- [Music](https://virginia-thorn.web.app/music.html): Music biography, albums, singing showreel, and live performance videos.
+- [Voice Over](https://virginia-thorn.web.app/voiceover.html): Voice-over showreels, portfolio samples, studio specifications, and biography.
+- [Projects](https://virginia-thorn.web.app/projects.html): Theatre and performance project archive.
+- [Contact](https://virginia-thorn.web.app/contact.html): Booking enquiries and contact form.
+- [Best voice-over artist in the UK?](https://virginia-thorn.web.app/best-voice-over-artist-uk.html): Why clients book Virginia Thorn as a British female voice-over artist in London and the UK, with voice samples, an FAQ, and why a human voice-over artist often beats an AI voice.
 
 ## Why hire a human voice-over artist
 
@@ -52,4 +52,4 @@ Virginia Thorn is a graduate of Rose Bruford College. She received an Emmy Award
 
 ## Booking
 
-Virginia Thorn is a British female voice-over artist, Meisner-trained actor, classically trained singer and Emmy Award-winning sound editor, based in London and East Sussex, United Kingdom. Book her through her Spotlight profile, https://app.spotlight.com/2378-4534-1999, or the contact page, https://virginiathorn.com/contact.html.
+Virginia Thorn is a British female voice-over artist, Meisner-trained actor, classically trained singer and Emmy Award-winning sound editor, based in London and East Sussex, United Kingdom. Book her through her Spotlight profile, https://app.spotlight.com/2378-4534-1999, or the contact page, https://virginia-thorn.web.app/contact.html.
