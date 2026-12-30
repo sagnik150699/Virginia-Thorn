@@ -143,4 +143,4 @@ See the [LICENSE](LICENSE) file for the full all-rights-reserved notice.
 Designed and built by **[Sagnik Bhattacharya](https://sagnikbhattacharya.com)**.
 
 ---
-*© 2026 Virginia Thorn. All rights reserved.*
+*© 2027 Virginia Thorn. All rights reserved.*
